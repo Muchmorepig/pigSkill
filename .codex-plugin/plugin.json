@@ -1,34 +1,21 @@
 {
   "name": "pig-skill",
-  "version": "0.1.1",
-  "description": "A growing collection of reusable research, writing, and productivity skills.",
-  "author": {
-    "name": "Muchun Wan",
-    "email": "muchmorepig@gmail.com",
-    "url": "https://github.com/Muchmorepig"
-  },
+  "version": "0.1.2",
+  "description": "Reusable research, writing, and plant-science weekly digest skills.",
+  "author": {"name": "Muchun Wan", "email": "muchmorepig@gmail.com", "url": "https://github.com/Muchmorepig"},
   "repository": "https://github.com/Muchmorepig/pigSkill",
-  "keywords": [
-    "agent-skills",
-    "research",
-    "writing",
-    "plant-science",
-    "wechat"
-  ],
+  "keywords": ["agent-skills", "research", "writing", "plant-science", "wechat"],
   "skills": "./skills/",
   "interface": {
     "displayName": "pigSkill",
-    "shortDescription": "Research and writing skills by Muchmorepig",
-    "longDescription": "A growing collection of reusable skills for scientific research, writing, analysis, and productivity.",
+    "shortDescription": "Plant-science digests and WeChat writing",
+    "longDescription": "Reusable workflows for source-verified scientific research, writing and WeChat HTML publishing.",
     "developerName": "Muchmorepig",
     "category": "Productivity",
-    "capabilities": [
-      "Read",
-      "Write"
-    ],
+    "capabilities": ["Read", "Write"],
     "websiteURL": "https://github.com/Muchmorepig/pigSkill",
     "defaultPrompt": [
-      "Use pigSkill to organize plant research materials into a WeChat article.",
+      "Use pigSkill to prepare a source-verified weekly plant research digest with a WeChat HTML file.",
       "Use the appropriate pigSkill workflow for this research or writing task."
     ],
     "brandColor": "#2E7D32"
