@@ -1,10 +1,20 @@
 {
   "name": "pig-skill",
-  "version": "0.1.2",
-  "description": "Reusable research, writing, and plant-science weekly digest skills.",
-  "author": {"name": "Muchun Wan", "email": "muchmorepig@gmail.com", "url": "https://github.com/Muchmorepig"},
+  "version": "0.2.0",
+  "description": "Quality-first plant science digests with distinct private research briefs, public WeChat HTML and papercut covers.",
+  "author": {
+    "name": "Muchun Wan",
+    "email": "muchmorepig@gmail.com",
+    "url": "https://github.com/Muchmorepig"
+  },
   "repository": "https://github.com/Muchmorepig/pigSkill",
-  "keywords": ["agent-skills", "research", "writing", "plant-science", "wechat"],
+  "keywords": [
+    "agent-skills",
+    "research",
+    "writing",
+    "plant-science",
+    "wechat"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "pigSkill",
@@ -12,10 +22,13 @@
     "longDescription": "Reusable workflows for source-verified scientific research, writing and WeChat HTML publishing.",
     "developerName": "Muchmorepig",
     "category": "Productivity",
-    "capabilities": ["Read", "Write"],
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
     "websiteURL": "https://github.com/Muchmorepig/pigSkill",
     "defaultPrompt": [
-      "Use pigSkill to prepare a source-verified weekly plant research digest with a WeChat HTML file.",
+      "Use pigSkill to prepare a source-verified plant science digest, a separate public WeChat HTML article with strengths and limitations, and a botanical papercut cover.",
       "Use the appropriate pigSkill workflow for this research or writing task."
     ],
     "brandColor": "#2E7D32"

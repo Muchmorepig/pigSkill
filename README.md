@@ -6,7 +6,7 @@
 
 | Skill | 功能 | 目录 |
 |---|---|---|
-| `plant-wechat-article-writer` | 检索核验多来源植物研究周报、生成科研精读版和公众号HTML；也支持现有科研素材改写为Markdown | [`skills/plant-wechat-article-writer`](skills/plant-wechat-article-writer) |
+| `plant-wechat-article-writer` | 按单篇质量筛选植物研究，生成个人科研版、公开公众号HTML和剪纸封面；也支持Markdown素材改写 | [`skills/plant-wechat-article-writer`](skills/plant-wechat-article-writer) |
 
 ## 安装单个 Skill
 
@@ -64,7 +64,7 @@ codex plugin marketplace add Muchmorepig/pigSkill --ref main
 ## 使用示例
 
 ```text
-使用 $plant-wechat-article-writer，检索本期植物研究周报，核验来源并去重；提供科研精读版和微信公众号HTML。
+使用 $plant-wechat-article-writer，检索本期高质量植物研究周报，核验原文并去重；提供个人科研版、含研究点评的微信公众号HTML和独立剪纸封面。两版不设置阅读排名。
 ```
 
 ## 新增 Skill 约定

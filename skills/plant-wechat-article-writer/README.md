@@ -1,27 +1,13 @@
 # plant-wechat-article-writer
 
-植物科研周报与微信公众号文章写作Skill，包含两个模式：
-
-**检索型周报**：优先自上一期以来的论文；至少5项、4个不同期刊/平台、3个板块；同刊原则上最多1篇，最多2篇必须解释；必要时回溯2–4周，核验原文日期与证据并跨期去重。聊天提供完整科研精读版（末尾保留优先3篇），同时生成单独的微信公众号HTML（无优先精读栏目）。
-
-**普通素材改写**：把已有论文清单、研究笔记或工具材料整理为Markdown公众号文章，用户明确要求时也可生成HTML，不强制周报数量约束。
-
-每篇在中文标题下方放置加粗“原文：英文题名”直接链接。预印本须明确“未经同行评议”，HTML用红色加粗。使用自然准确的中文，减少机械否定转折句式。
-
+植物研究周报及公众号写作。周报按单篇质量择优，目标至少5项，不设期刊数量或同刊限额，尽量跨板块；核验原文并去重。
+- 聊天个人科研版：深入解读、逐篇图表阅读建议、个人研究启发、证据边界。
+- 独立公众号HTML：研究解读＋研究点评（亮点、局限），可附公开数据与代码；无个人启发或内部执行记录。
+- 独立「植物周报·剪纸版」封面。
+两版均保留置顶加粗的原文链接和准确发表信息，预印本红字标注；均不设阅读排名，可有科学小结。Humanizer可用时审校，不改变事实。
+普通素材改写继续支持Markdown，亦可按需HTML。
 ## 安装
-
-在Codex中运行：
-
     $skill-installer install https://github.com/Muchmorepig/pigSkill/tree/main/skills/plant-wechat-article-writer
-
-也可复制整个Skill目录至 $HOME/.agents/skills/plant-wechat-article-writer/，并保留references目录，安装后如未出现可重启Codex。
-
+或复制完整目录至 $HOME/.agents/skills/plant-wechat-article-writer/，保留references目录。
 ## 示例
-
-周报：
-    使用 $plant-wechat-article-writer，检索本期高质量植物研究，先核验来源并去重，交付科研精读版和微信公众号HTML。
-
-素材改写：
-    使用 $plant-wechat-article-writer，把我的论文清单改写成公众号文章，保存为标题.md。
-
-参考文件：weekly-report-policy.md（检索核验）、wechat-html-style.md（HTML）、article-structures.md（文章结构）、editorial-style.md（文字规范）、research-entry-patterns.md（研究类型）、quality-checklist.md（终检）。
+    使用 $plant-wechat-article-writer，按质量优先检索本期周报，交付个人科研版、公众号HTML和剪纸封面，不设阅读排名。
