@@ -1,6 +1,6 @@
 {
   "name": "pig-skill",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Quality-first plant science digests with distinct private research briefs, public WeChat HTML and papercut covers.",
   "author": {
     "name": "Muchun Wan",
@@ -28,7 +28,7 @@
     ],
     "websiteURL": "https://github.com/Muchmorepig/pigSkill",
     "defaultPrompt": [
-      "Use pigSkill to prepare a source-verified plant science digest, a separate public WeChat HTML article with strengths and limitations, and a botanical papercut cover.",
+      "Use pigSkill to prepare a source-verified plant science digest, a separate public WeChat HTML article with bold key findings, in-context qualifications and one 亮点 per study, and a botanical papercut cover.",
       "Use the appropriate pigSkill workflow for this research or writing task."
     ],
     "brandColor": "#2E7D32"

@@ -64,7 +64,7 @@ codex plugin marketplace add Muchmorepig/pigSkill --ref main
 ## 使用示例
 
 ```text
-使用 $plant-wechat-article-writer，检索本期高质量植物研究周报，核验原文并去重；提供个人科研版、含研究点评的微信公众号HTML和独立剪纸封面。两版不设置阅读排名。
+使用 $plant-wechat-article-writer 检索本期植物研究周报并核验原文、跨期去重。交付个人科研版、微信公众号 HTML 和独立剪纸封面。公众号逐篇加粗重点结论，只设「亮点」一项评价，将适用条件写进正文。两版均不设阅读排名。
 ```
 
 ## 新增 Skill 约定
