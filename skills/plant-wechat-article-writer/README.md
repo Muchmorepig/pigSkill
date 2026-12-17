@@ -1,13 +1,19 @@
 # plant-wechat-article-writer
 
-植物研究周报及公众号写作。周报按单篇质量择优，目标至少5项，不设期刊数量或同刊限额，尽量跨板块；核验原文并去重。
-- 聊天与私人归档提供完整个人精读稿。讲清背景、术语、实验比较和关键数字的含义，解释重点结论如何得出。逐篇指出读图要点、证据边界和相关的个人研究启发。
-- 独立公众号 HTML 逐篇加粗重点结论，保留关键数据，在行文中交代证据适用范围。唯一评价标签为「亮点」。可附公开数据与代码，删除个人启发和内部记录。
-- 独立「植物周报·剪纸版」封面。
-两版均保留置顶加粗的原文链接和准确发表信息，预印本红字标注；均不设阅读排名，可有科学小结。Humanizer可用时审校，不改变事实。
-普通素材改写继续支持Markdown，亦可按需HTML。
+按单篇科学质量筛选植物研究，目标至少 5 项，尽量跨板块。核验原文，跨期去重，不设期刊配额或阅读排名。
+
+- **个人精读版**在聊天和私人归档中解释背景、术语、对照、数据和推断依据。逐篇给出读图建议及相关的研究启发，有合适原图时注明建议截图的位置。
+- **公众号 HTML** 将来源统计放在英文刊头下。每篇保留加粗的重点结论和一处「亮点」。原文信息后可插入该论文的截图。末尾只写本期小结。见[排版模板](assets/weekly-wechat.html)和[离线生成方法](references/render-weekly.md)。
+- **独立封面**以[剪纸样图](assets/papercut-cover-reference.png)为固定视觉参考，按本期研究重选植物和器官。见[封面规范](references/papercut-cover.md)。
+
+两版均保留加粗的原文链接与准确发表信息，公开版预印本用红色粗体。Humanizer 可用时分别审校两版，再回查原始证据。普通素材改写可单独输出 Markdown 或 HTML。
+
 ## 安装
+
     $skill-installer install https://github.com/Muchmorepig/pigSkill/tree/main/skills/plant-wechat-article-writer
-或复制完整目录至 $HOME/.agents/skills/plant-wechat-article-writer/，保留references目录。
+
+也可复制整个目录至 `$HOME/.agents/skills/plant-wechat-article-writer/`，保留 references、assets、scripts 和 agents 子目录。
+
 ## 示例
-    使用 $plant-wechat-article-writer，按质量优先检索本期周报，交付个人科研版、公众号HTML和剪纸封面，不设阅读排名。
+
+    使用 $plant-wechat-article-writer 检索本期周报，交付个人精读版、公众号 HTML 和剪纸封面。按本期论文选植物，正文配图采用论文原图截图。

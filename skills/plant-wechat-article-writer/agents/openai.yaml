@@ -2,6 +2,6 @@ interface:
   display_name: "植物科研周报与公众号"
   short_description: "质量优先，私人科研简报、公开HTML及剪纸封面"
   brand_color: "#2E7D32"
-  default_prompt: "使用 $plant-wechat-article-writer 按单篇质量核验植物研究，分别编辑个人科研版和公众号HTML，生成独立剪纸封面。公众号逐篇加粗重点结论，评价只写「亮点」，适用条件融入正文。两版均不设阅读排名。"
+  default_prompt: "使用 $plant-wechat-article-writer 按单篇质量核验植物研究，分别编辑个人科研版和公众号HTML，按剪纸样图用当期研究植物制作新封面。刊头汇总来源，正文配图只用对应论文截图。公众号逐篇加粗重点结论，评价只写「亮点」，适用条件融入正文。两版均不设阅读排名。"
 policy:
   allow_implicit_invocation: true
